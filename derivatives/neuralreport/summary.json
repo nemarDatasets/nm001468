@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "fNIRS dataset of Stroop task with block design",
+  "modality": "nirs",
+  "n_subjects": 45,
+  "n_recordings": 45,
+  "recording_hours": 21.152679
+}

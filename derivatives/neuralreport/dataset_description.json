@@ -1,0 +1,5 @@
+{
+  "Name": "NeuralReport QC: fNIRS dataset of Stroop task with block design",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative"
+}
