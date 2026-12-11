@@ -1,0 +1,81 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Lingwei Zeng": {
+      "orcid": "0000-0002-8331-6179",
+      "affiliations": [
+        {
+          "name": "Fourth Military Medical University"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.57760/sciencedb.28229",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1117/1.NPh.12.4.045009",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001468",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001468",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS dataset of Stroop task with block design",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "1.04 GB (46 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 45 participants performing a block-design Stroop task. Participants were assigned to a decoded neurofeedback group or a sham neurofeedback group. The data were recorded with a Shimadzu LABNIRS system and hold oxygenated and deoxygenated haemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) format.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system using three wavelengths (780, 805, 830 nm) at about 25.6 Hz over a frontal T-layout of 35 channels. Shimadzu text exports of HbO and HbR were converted unchanged to SNIRF, with event onsets taken from the exported event lists.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Stroop task"
+    },
+    {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
+      "term": "interference control"
+    },
+    {
+      "term": "hemoglobin"
+    }
+  ],
+  "source_hash": "ca57325d003b3e7be9027f602918dcb0bd46174f59de0dbf99e23c749fffbddf"
+}
