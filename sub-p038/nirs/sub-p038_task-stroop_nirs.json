@@ -1,0 +1,66 @@
+{
+  "TaskName": "stroop",
+  "SamplingFrequency": 25.641,
+  "NIRSChannelCount": 70,
+  "NIRSSourceOptodeCount": 12,
+  "NIRSDetectorOptodeCount": 12,
+  "RecordingDuration": 1528.61,
+  "RecordingType": "continuous",
+  "Manufacturer": "Shimadzu",
+  "ManufacturersModelName": "LABNIRS",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        780.0,
+        805.0,
+        830.0
+      ],
+      "Confidence": "paper",
+      "Source": "paper doi:10.1117/1.NPh.12.4.045009, Sec. 2.3 'Brain Imaging Tools and Channel Layout'",
+      "Quote": "an optical brain function imaging device (LABNIRS, Shimadzu Corp., Japan) was used to monitor the concentration of hemoglobin via a three-wavelength near-infrared semiconductor laser (780, 805, and 830 nm)"
+    },
+    "hb_unit": {
+      "Value": "mM*cm",
+      "Confidence": "software-convention",
+      "Source": "Shimadzu brochure C297-E089C, Near-Infrared Optical Brain-Function Imaging Systems (2023), p.4 and p.13: https://www.shimadzu.com/an/sites/shimadzu.com.an/files/pim/pim_document_file/brochures/22410/c297-e089.pdf",
+      "Quote": "\"Since the exact path traversed by the light through the body (optical path length) cannot be determined, it is not possible to calculate the Hb concentration as an absolute value. Therefore, the change in Hb (change in Hb concentration multiplied by the path length) is determined instead.\" Fig. axis: \"Hb concentration fluctuations (mM cm)\"",
+      "Note": "30 mm source-detector separation (paper Sec. 2.3), DPF not applied in the raw export (the paper applies DPF [6.0 6.0 6.0] during offline preprocessing). Neither the export nor the paper states a unit in the exported text files; magnitude check (derived-from-data, all 45 Hb exports, Job t1-sdb28229-magcheck): every oxyHb column is 0.000000 at t = 0 (change from the start of the recording); per-export median |oxyHb| is 0.0141-0.0521, 99th percentile |oxyHb| is 0.0708-0.3664, largest |oxyHb| is 0.1413-6.7572 over 22-41 min recordings - consistent with mM*cm changes, not with uM or M. Values are written as exported."
+    },
+    "sampling_frequency": {
+      "Value": 25.641,
+      "Confidence": "derived-from-data",
+      "Source": "Time(sec) column of every export (inspection Job t1-sdb28229-insp); paper doi:10.1117/1.NPh.12.4.045009, Sec. 2.6",
+      "Quote": "Time(sec) steps by 0.039 s in all 45 exports (1/0.039 s = 25.641 Hz) -- paper Sec. 2.6: 'The sampling rate was 25.6 Hz'",
+      "Note": "The export time step is 0.039 s (25.641 Hz), matching the paper statement of 25.6 Hz within rounding; the SNIRF time vectors use the exported Time(sec) values"
+    },
+    "device": {
+      "Value": "Shimadzu LABNIRS (continuous-wave)",
+      "Confidence": "paper",
+      "Source": "paper doi:10.1117/1.NPh.12.4.045009, Sec. 2.3 'Brain Imaging Tools and Channel Layout'",
+      "Quote": "an optical brain function imaging device (LABNIRS, Shimadzu Corp., Japan) was used to monitor the concentration of hemoglobin via a three-wavelength near-infrared semiconductor laser"
+    },
+    "channel_kinds": {
+      "Value": "HbO and HbR per source-detector pair (the export's HbT = HbO + HbR is excluded); Shimadzu 'Hb' export without smoothing or baseline correction",
+      "Confidence": "stated",
+      "Source": "header of every Hb export (inspection Job t1-sdb28229-insp)",
+      "Quote": "Data Type Hb; Smoothed Type None; Baseline Method None; columns per channel: oxyHb deoxyHb totalHb"
+    },
+    "layout": {
+      "Value": "35 channels, 12 sources x 12 detectors in a frontal T-layout; source/detector pair of each channel from the export header pair list",
+      "Confidence": "stated",
+      "Source": "export header pair list (35 pairs, identical in all 45 exports, inspection Job t1-sdb28229-insp); paper doi:10.1117/1.NPh.12.4.045009, Sec. 2.3 and Table 2",
+      "Quote": "header: 35 pairs (1,1)(2,1)(2,2)(3,2)(3,3)... -- paper: 'We designed a \"T\" layout on the frontal lobe, and the probe arrays allowed for 35 different measurement channels, with 3.0 cm of source-detector separation. Note that no short channel was employed in our experiment, as shown in Fig. 1.'",
+      "Note": "optodes.tsv lists optodes with n/a coordinates as per standard BIDS when 3D digitized coordinates are not included in the raw export"
+    },
+    "path_length": {
+      "Value": {
+        "sd_distance_mm": 30,
+        "dpf": null
+      },
+      "Confidence": "paper",
+      "Source": "paper doi:10.1117/1.NPh.12.4.045009, Sec. 2.3 'Brain Imaging Tools and Channel Layout'",
+      "Quote": "with 3.0 cm of source-detector separation"
+    }
+  },
+  "SNIRFContainerNotes": "HbO and HbR are in /nirs/data1, ordered by source-detector pair. No value was changed. Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}
