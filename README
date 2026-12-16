@@ -93,8 +93,8 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check FLAG (hbo: declared unit implies median SD 226 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 278 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 264 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 6 outlier recordings.
+- upstream source (10.57760/sciencedb.28229, not bundled here) one-command fNIRS processing (`python upstream source (10.57760/sciencedb.28229, not bundled here) --config upstream source (10.57760/sciencedb.28229, not bundled here) see upstream source (10.57760/sciencedb.28229, not bundled here)
+- upstream source (10.57760/sciencedb.28229, not bundled here) unit check FLAG (hbo: declared unit implies median SD 226 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); declared unit implies median SD 278 uM (outside 0.005-50.0 uM); magnitudes fit uM (scaling factor ~1e+4); hbr: declared unit implies median SD 264 uM (outside 0.005-50.0 uM); magnitudes fit); channel layout CONSISTENT, 6 outlier recordings.
 ## SNIRF container notes
 - HbO and HbR are in `/nirs/data1`, ordered by source-detector pair. No value was changed.
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
