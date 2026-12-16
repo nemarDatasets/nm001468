@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset of Stroop task with block design",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 45 participants performing a block-design Stroop task. Participants took part in a decoded neurofeedback trial, with 20 in the decoded neurofeedback group and 25 in a sham control group. The BIDS-NIRS (SNIRF) release holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system.",
-  "methods_description": "Recordings were made with a continuous-wave Shimadzu LABNIRS system using three wavelengths (780, 805 and 830 nm) at about 25.6 Hz over a frontal channel layout. Haemoglobin concentration changes (HbO and HbR) were exported from the Shimadzu text files and converted unchanged to SNIRF, with events taken from the exported event lists.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 45 participants performing a block-design Stroop task, collected in a decoded neurofeedback trial with a decoded neurofeedback group (n=20) and a sham group (n=25). The release provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system at about 25.6 Hz, converted to BIDS-NIRS (SNIRF) as a derivative dataset.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS device using three wavelengths (780, 805, 830 nm) over a frontal channel layout at a sampling rate of about 25.6 Hz. Shimadzu text exports of HbO and HbR were converted unchanged to SNIRF, with events taken from the exported event lists.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -37,7 +37,10 @@
       "term": "interference control"
     },
     {
-      "term": "hemoglobin"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     }
   ],
   "related_identifiers": [
@@ -78,5 +81,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "2121857d9efe3e66576049bac625bb7637be67ab515d135cb02da6d8cb83d222"
+  "source_hash": "c62dc70d251a331d5c76b7676861956bce0649da16e0b108c4c8c172188d444e"
 }
