@@ -1,38 +1,38 @@
 {
-    "Name": "fNIRS dataset of Stroop task with block design",
-    "BIDSVersion": "1.10.0",
-    "DatasetType": "derivative",
-    "License": "CC-BY-NC-4.0",
-    "Authors": [
-        "Lingwei Zeng"
-    ],
-    "ReferencesAndLinks": [
-        "https://doi.org/10.57760/sciencedb.28229",
-        "https://www.scidb.cn/en/detail?dataSetId=b85f4489b154481fb89319b30d5bca83",
-        "https://doi.org/10.1117/1.NPh.12.4.045009"
-    ],
-    "GeneratedBy": [
-        {
-            "Name": "Depositor processing (as released)",
-            "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
-        },
-        {
-            "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-            "Version": "126cd1888e",
-            "CodeURL": "https://github.com/nemarDatasets/nm000970/tree/main/code",
-            "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
-        }
-    ],
-    "SourceDatasets": [
-        {
-            "URL": "https://www.scidb.cn/en/detail?dataSetId=b85f4489b154481fb89319b30d5bca83",
-            "DOI": "10.57760/sciencedb.28229",
-            "Version": "1"
-        }
-    ],
-    "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.NPh.12.4.045009).",
-    "EthicsApprovals": [
-        "Medical Ethics Committee of the First Affiliated Hospital of the Fourth Military Medical University (Approval No. KY20243578-1)"
-    ],
-    "Version": "1.0.0"
+  "Name": "fNIRS dataset of Stroop task with block design",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "License": "CC-BY-NC-4.0",
+  "Authors": [
+    "Lingwei Zeng"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.57760/sciencedb.28229",
+    "https://www.scidb.cn/en/detail?dataSetId=b85f4489b154481fb89319b30d5bca83",
+    "https://doi.org/10.1117/1.NPh.12.4.045009"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Depositor processing (as released)",
+      "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
+    },
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "126cd1888e",
+      "CodeURL": "https://github.com/nemarDatasets/nm000970/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.scidb.cn/en/detail?dataSetId=b85f4489b154481fb89319b30d5bca83",
+      "DOI": "10.57760/sciencedb.28229",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1117/1.NPh.12.4.045009).",
+  "EthicsApprovals": [
+    "Medical Ethics Committee of the First Affiliated Hospital of the Fourth Military Medical University (Approval No. KY20243578-1)"
+  ],
+  "Version": "1.0.1"
 }

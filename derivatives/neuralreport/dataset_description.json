@@ -1,5 +1,12 @@
 {
-  "Name": "NeuralReport QC: fNIRS dataset of Stroop task with block design",
-  "BIDSVersion": "1.9.0",
-  "DatasetType": "derivative"
+  "Name": "NeuralReport Quality Control & Feasibility Report",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "neuralreport",
+      "Version": "0.1.0",
+      "CodeURL": "https://github.com/facebookresearch/neuroai"
+    }
+  ]
 }
