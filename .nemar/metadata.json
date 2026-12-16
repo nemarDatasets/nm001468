@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset of Stroop task with block design",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 45 participants performing a block-design Stroop task, collected as part of a decoded neurofeedback study with a neurofeedback group and a sham-control group. The release provides oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system, converted to BIDS-NIRS (SNIRF). The data support research on interference control and fNIRS-based neurofeedback.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a Shimadzu LABNIRS system using three wavelengths (780, 805, 830 nm) over a frontal source-detector layout at about 25.6 Hz. Participants performed a block-design Stroop task. HbO and HbR values from the original text exports were converted unchanged to SNIRF, with event onsets taken from the exported event lists.",
+  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 45 participants performing a block-design Stroop task. Participants took part in a decoded neurofeedback trial, with 20 in the decoded neurofeedback group and 25 in a sham control group. The BIDS-NIRS (SNIRF) release holds oxygenated and deoxygenated haemoglobin concentration changes recorded with a Shimadzu LABNIRS system.",
+  "methods_description": "Recordings were made with a continuous-wave Shimadzu LABNIRS system using three wavelengths (780, 805 and 830 nm) at about 25.6 Hz over a frontal channel layout. Haemoglobin concentration changes (HbO and HbR) were exported from the Shimadzu text files and converted unchanged to SNIRF, with events taken from the exported event lists.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -49,7 +49,7 @@
     {
       "identifier": "10.1117/1.NPh.12.4.045009",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001468",
@@ -75,7 +75,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "source_hash": "ca57325d003b3e7be9027f602918dcb0bd46174f59de0dbf99e23c749fffbddf"
+  "source_hash": "2121857d9efe3e66576049bac625bb7637be67ab515d135cb02da6d8cb83d222"
 }
