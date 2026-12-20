@@ -17,10 +17,8 @@
       "Description": "The release holds oxygenated haemoglobin (HbO) and deoxygenated haemoglobin (HbR) concentration changes and no measured light intensities; this copy converts the released values unchanged. Processing not described by the source: neither the repository record nor the files of the release say how these values were produced from the measured intensities. Source format as read by the converter: Shimadzu LABNIRS/FOIRE text exports."
     },
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
-      "Version": "126cd1888e",
-      "CodeURL": "https://github.com/nemarDatasets/nm000970/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS (SNIRF) for this NEMAR dataset"
+      "Name": "fnirs_bids converter",
+      "Description": "Conversion of the public ScienceDB Shimadzu LABNIRS text exports (10.57760/sciencedb.28229) to BIDS-NIRS (SNIRF 1.1); numerical HbO/HbR values copied verbatim without scaling."
     }
   ],
   "SourceDatasets": [
@@ -34,5 +32,5 @@
   "EthicsApprovals": [
     "Medical Ethics Committee of the First Affiliated Hospital of the Fourth Military Medical University (Approval No. KY20243578-1)"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.3"
 }
