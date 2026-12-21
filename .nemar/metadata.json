@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset of Stroop task with block design",
-  "description": "Prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 45 participants performing a block-design Stroop task during a pretest session. Participants were assigned to a decoded neurofeedback group (n=20) or a sham group (n=25). Data were acquired with a Shimadzu LABNIRS system over 35 frontal channels and provide oxygenated and deoxygenated hemoglobin concentration changes, converted to BIDS-NIRS (SNIRF) with event onsets for Stroop triggers. The physical units of the HbO/HbR values are not verified by the source (declared as n/a in channels.tsv); values are released unchanged from the original exports.",
-  "methods_description": "Continuous prefrontal fNIRS was recorded with a Shimadzu LABNIRS system at about 25.64 Hz using a T-layout of 12 sources and 12 detectors (35 channels, 3.0 cm separation, no short channels). The released HbO and HbR values were converted unchanged from LABNIRS text exports to SNIRF 1.1, and events were derived from the companion event lists.",
+  "description": "This dataset contains continuous prefrontal functional near-infrared spectroscopy (fNIRS) recordings from 45 participants performing a block-design Stroop task during a pretest session. Participants belonged to either a decoded neurofeedback group (n=20) or a sham group (n=25). Recordings were acquired with a Shimadzu LABNIRS system using 35 frontal source-detector pairs and are provided as oxygenated and deoxygenated haemoglobin concentration changes in BIDS-NIRS (SNIRF) format, with Stroop trigger events.",
+  "methods_description": "Prefrontal fNIRS was recorded with a Shimadzu LABNIRS system at about 25.64 Hz using 12 sources and 12 detectors in a frontal T-layout (35 channels, 3.0 cm separation, no short channels). HbO and HbR concentration changes from the released text exports were copied unchanged into SNIRF 1.1, with Stroop events derived from the LABNIRS event lists.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -27,16 +27,21 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "neurofeedback"
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "block design"
     },
     {
       "term": "interference control"
     },
     {
-      "term": "hemoglobin"
-    },
-    {
-      "term": "block design"
+      "term": "Hemoglobins",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006454"
     }
   ],
   "related_identifiers": [
@@ -48,7 +53,7 @@
     {
       "identifier": "10.1117/1.NPh.12.4.045009",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001468",
@@ -77,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6c22561e8e3cc910deb87c0a59854959bc315f8974eb4bfc4bbba6e96b9940a7"
+  "source_hash": "6694c6e6429f82ec1e30db3742b3ee0b7f2de617f3fc5b73a67e7c8f391c0c5a"
 }
