@@ -1,18 +1,21 @@
+1.0.6	2026-12-21
+  - Aligned participant ID range in README.md with participants.tsv (sub-p001..sub-p045), scrubbed internal history phrasing from CHANGES, and bumped Version to 1.0.6.
+
 1.0.5	2026-12-21
-  - Removed internal FactsProvenance metadata blocks from all 45 *_nirs.json sidecars and bumped Version to 1.0.5.
+  - Removed internal provenance metadata blocks from all 45 *_nirs.json sidecars and bumped Version to 1.0.5.
 
 1.0.4	2026-12-20
   - Added 25.64 Hz sampling rate notation alongside exact 25.641 Hz (0.039 s step) in README.md and bumped Version to 1.0.4.
 
 1.0.3	2026-12-20
   - Clarified hemoglobin unit and scaling provenance consistently across README.md and all 45 sub-*/nirs/*_channels.tsv files: confirmed zero rescaling of upstream Shimadzu LABNIRS oxyHb/deoxyHb exports and set channels.tsv units to n/a because neither the source export nor companion paper establishes absolute physical concentration units.
-  - Removed private repository CodeURL (nm000970) and non-public Version from GeneratedBy in dataset_description.json; replaced README boilerplate with clean README.md including per-run channel count (70) and File layout section; wrote official CC-BY-NC-4.0 LICENSE text; bumped Version to 1.0.3.
+  - Removed non-public repository CodeURL and internal Version from GeneratedBy in dataset_description.json; replaced README boilerplate with clean README.md including per-run channel count (70) and File layout section; wrote official CC-BY-NC-4.0 LICENSE text; bumped Version to 1.0.3.
 
 1.0.2	2026-12-16
   - Cure README/LICENSE/GeneratedBy metadata and sync Version.
 
 1.0.1	2026-12-16
-  - Regenerated real derivatives/neuralreport/ via neural_report_qc.
+  - Regenerated derivatives/neuralreport/ NeuralReport quality-control summary.
 
 1.0.0	2026-12-15
   - Clean-history BIDS release with scrubbed recording headers, regular-Git NeuralReport QC, and verified SourceDatasets/EthicsApprovals.
