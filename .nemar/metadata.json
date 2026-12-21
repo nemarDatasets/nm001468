@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset of Stroop task with block design",
-  "description": "A BIDS-NIRS conversion of a prefrontal fNIRS dataset recorded during a block-design Stroop task. It includes 45 participants, 20 in a decoded neurofeedback group and 25 in a sham group, recorded with a Shimadzu LABNIRS system during the pretest session. The data comprise oxygenated and deoxygenated haemoglobin concentration changes across 35 frontal source-detector pairs, together with Stroop trigger events.",
-  "methods_description": "Continuous prefrontal fNIRS was recorded with a Shimadzu LABNIRS system at 25.641 Hz using 12 sources and 12 detectors in a frontal T-layout (35 channels, 3.0 cm separation, no short channels). The released HbO and HbR values were converted unchanged from LABNIRS text exports to SNIRF 1.1, and events were derived from the companion LABNIRS event lists.",
+  "description": "Prefrontal fNIRS recordings from 45 participants (20 decoded neurofeedback, 25 sham) performing a block-design Stroop task in the pretest session, acquired with a Shimadzu LABNIRS system. The dataset provides oxygenated and deoxygenated hemoglobin concentration changes across 35 frontal source-detector pairs, together with Stroop trigger events. It is a BIDS-NIRS (SNIRF) conversion of the Science Data Bank release and accompanies a study on decoded fNIRS neurofeedback for improving interference control.",
+  "methods_description": "Continuous prefrontal fNIRS was recorded with a Shimadzu LABNIRS system at about 25.64 Hz using a frontal T-layout of 12 sources and 12 detectors (35 channels, 3.0 cm separation). Released HbO and HbR concentration changes were copied unchanged into SNIRF 1.1, and Stroop events were derived from the LABNIRS event lists.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -24,13 +24,17 @@
       "term": "Stroop task"
     },
     {
+      "term": "Neurofeedback",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D058765"
+    },
+    {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
       "term": "block design"
-    },
-    {
-      "term": "prefrontal cortex"
-    },
-    {
-      "term": "neurofeedback"
     },
     {
       "term": "hemoglobin"
@@ -45,7 +49,7 @@
     {
       "identifier": "10.1117/1.NPh.12.4.045009",
       "identifier_type": "DOI",
-      "relation_type": "References"
+      "relation_type": "IsDescribedBy"
     },
     {
       "identifier": "https://github.com/nemarDatasets/nm001468",
@@ -74,5 +78,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4a20650936525a3fd4e117a88fdd35f586e7bfdf5af62380c50af8dd145b3bd4"
+  "source_hash": "94be80b0e65aa45e82365d46e72824891fb958cd8852b19a444c2e06b40a6e48"
 }
