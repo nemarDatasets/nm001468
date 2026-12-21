@@ -1,3 +1,6 @@
+1.0.5	2026-12-21
+  - Removed internal FactsProvenance metadata blocks from all 45 *_nirs.json sidecars and bumped Version to 1.0.5.
+
 1.0.4	2026-12-20
   - Added 25.64 Hz sampling rate notation alongside exact 25.641 Hz (0.039 s step) in README.md and bumped Version to 1.0.4.
 
