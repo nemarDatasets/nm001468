@@ -4,7 +4,7 @@
 
 BIDS-NIRS (`BIDS 1.10.0`, `DatasetType: derivative`, SNIRF 1.1) conversion of the Science Data Bank release *"fNIRS dataset of Stroop task with block design"* (`doi:10.57760/sciencedb.28229`, Version 1, `CC-BY-NC-4.0`; Zeng, 2025; companion paper `doi:10.1117/1.NPh.12.4.045009`, *Neurophotonics* 12(4):045009).
 
-This release contains **45 participants** (`sub-decnef09`..`sub-decnef28` in the decoded neurofeedback group, `n=20`; `sub-sham04`..`sub-sham37` in the sham group, `n=25`) and **45 continuous prefrontal fNIRS recordings** (`task-stroop`, 21.153 hours total) from the pretest block-design Stroop session acquired with a Shimadzu LABNIRS system (`25.641 Hz`, 0.039 s sample step).
+This release contains **45 participants** (`sub-decnef09`..`sub-decnef28` in the decoded neurofeedback group, `n=20`; `sub-sham04`..`sub-sham37` in the sham group, `n=25`) and **45 continuous prefrontal fNIRS recordings** (`task-stroop`, 21.153 hours total) from the pretest block-design Stroop session acquired with a Shimadzu LABNIRS system (`25.64 Hz` / `25.641 Hz`, 0.039 s sample step).
 
 - **Channels per recording:** 70 processed hemoglobin channels per recording (35 `NIRSCWHBO` + 35 `NIRSCWHBR` across 35 frontal T-layout source-detector pairs; 12 sources × 12 detectors, 3.0 cm separation, no short channels; 3,150 total channel time series across all 45 runs).
 - **Events:** 2,875 Stroop trigger events across 45 `*_events.tsv` files derived from the companion LABNIRS event list `.csv` files (`task-stroop_events.json`).
@@ -41,5 +41,5 @@ Source ethics approval (from companion paper `doi:10.1117/1.NPh.12.4.045009`):
 - `LICENSE`: official CC-BY-NC-4.0 license text.
 - `participants.tsv` / `participants.json`: participant table (45 participants with `group` = `decnef` or `sham`).
 - `task-stroop_events.json`: task event column definitions.
-- `sub-*/nirs/`: 45 continuous 70-channel 25.641 Hz SNIRF recordings with `*_nirs.json`, `*_channels.tsv` (`units = n/a`), `*_optodes.tsv`, and `*_events.tsv`.
+- `sub-*/nirs/`: 45 continuous 70-channel 25.64 Hz (`25.641 Hz`) SNIRF recordings with `*_nirs.json`, `*_channels.tsv` (`units = n/a`), `*_optodes.tsv`, and `*_events.tsv`.
 - `derivatives/neuralreport/`: automated NeuralReport quality-control summary.
